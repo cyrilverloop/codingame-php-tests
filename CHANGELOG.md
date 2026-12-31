@@ -14,6 +14,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - symfony/string v8.1.10 => v8.2.3.
 - symfony/translation-contracts v3.7.1 => v3.8.1.
 - twig/twig v3.30.0 => v3.32.1.
+- phpunit 13.4.6 => 13.5.7.
+- psalm 6.20.5 => 7.60.0.
+- phpcs 3.13.6 => 4.0.4.
+- phpcbf 3.13.6 => 4.0.4.
+- infection 0.35.8 => 0.35.16.
 
 ## [6.22.0] - 2026-11-02
 ### Changed
