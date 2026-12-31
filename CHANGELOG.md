@@ -4,6 +4,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+### Changed
+- cyril-verloop/codingame-configuration 1.31.0 => 1.32.0.
+- mikey179/vfsstream v1.6.12 => v1.6.13.
+- symfony/deprecation-contracts v3.7.1 => v3.8.1.
+- symfony/polyfill-intl-grapheme v1.43.3 => v1.44.1.
+- symfony/polyfill-mbstring v1.43.3 => v1.44.1.
+- symfony/string v8.1.10 => v8.2.3.
+- symfony/translation-contracts v3.7.1 => v3.8.1.
+- twig/twig v3.30.0 => v3.32.1.
+
 ## [6.22.0] - 2026-11-02
 ### Changed
 - phpunit 13.3.6 => 13.4.6.
